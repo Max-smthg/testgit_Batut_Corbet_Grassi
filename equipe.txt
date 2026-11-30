@@ -1,1 +1,1 @@
-Objectif = Faire un masterlind par grp de 3
+Objectif = tester ensemble
