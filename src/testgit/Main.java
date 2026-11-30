@@ -15,7 +15,7 @@ public class Main {
      */
     public static void main(String[] args) {
         System.out.println("A : Maxime Batut");
-        System.out.println("B ");
+        System.out.println("B Mattia Grassi");
         System.out.println("C ");
     }
 
